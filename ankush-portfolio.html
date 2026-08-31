@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ankush Kumar Tiwari — Computer Science & Engineering student portfolio." />
+  <title>Ankush Kumar Tiwari | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --bg:#07090d;--panel:#0e1219;--text:#f4f7fb;--muted:#98a2b3;
+  --line:rgba(255,255,255,.1);--accent:#7c5cff;--accent2:#27d6c4;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 80% 10%,rgba(124,92,255,.15),transparent 28%),radial-gradient(circle at 10% 60%,rgba(39,214,196,.08),transparent 25%);pointer-events:none}
+.bg-grid{position:fixed;inset:0;opacity:.12;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:55px 55px;pointer-events:none}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:0 24px;position:relative;z-index:10}.logo{font:700 28px "Space Grotesk";color:#fff;text-decoration:none}.logo span{color:var(--accent)}
+nav{display:flex;gap:25px}nav a,.social a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover,.social a:hover{color:#fff}.menu{display:none;background:none;border:0;color:#fff;font-size:24px}
+.section{max-width:1180px;margin:auto;padding:110px 24px}.hero{min-height:calc(100vh - 78px);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:70px;padding-top:70px}
+.eyebrow{font-size:12px;letter-spacing:2px;color:var(--accent2);font-weight:700;margin:0 0 16px}.hero h1,.section h2{font-family:"Space Grotesk";line-height:1.02;margin:0}.hero h1{font-size:clamp(55px,8vw,100px);letter-spacing:-4px}.hero h1 span,.section h2 span{color:var(--accent)}.hero-text{max-width:650px;color:var(--muted);font-size:18px;margin:28px 0}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}.primary{background:#fff;color:#07090d}.secondary{border:1px solid var(--line);color:#fff}.social{display:flex;gap:22px;margin-top:28px}
+.hero-card{min-height:480px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02));position:relative;overflow:hidden;display:flex;align-items:end;padding:30px}.orb{position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff, #7c5cff 12%,transparent 60%);filter:blur(3px);top:30px;right:-60px;opacity:.8}.card-content{position:relative;width:100%}.status{font-size:12px;color:#cbd2dc}.status i{display:inline-block;width:7px;height:7px;background:#4ade80;border-radius:50%;margin-right:7px}.initials{font:700 130px "Space Grotesk";letter-spacing:-8px;margin:50px 0 10px}.card-content>p{color:var(--muted)}.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:25px}.mini-stats div{border-top:1px solid var(--line);padding-top:12px}.mini-stats strong{display:block;font:700 22px "Space Grotesk"}.mini-stats small{color:var(--muted);font-size:10px}
+.section-head{margin-bottom:45px}.section h2{font-size:clamp(38px,5vw,64px);letter-spacing:-2px}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:70px}.large{font-size:25px;max-width:700px}.facts{display:grid;gap:20px}.facts div{border-bottom:1px solid var(--line);padding-bottom:16px}.facts span{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill-card,.achievement{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:18px;padding:25px}.skill-card span,.achievement b{color:var(--accent2);font-size:12px}.skill-card h3{font:600 21px "Space Grotesk"}.skill-card p,.achievement p{color:var(--muted);font-size:14px}
+.project{display:grid;grid-template-columns:100px 1fr;gap:30px;border:1px solid var(--line);border-radius:25px;padding:40px;background:linear-gradient(120deg,rgba(124,92,255,.08),rgba(255,255,255,.02))}.project-number{font:700 45px "Space Grotesk";color:var(--accent)}.tag{color:var(--accent2);font-size:12px;text-transform:uppercase;letter-spacing:1px}.project h3{font:700 40px "Space Grotesk";margin:10px 0}.project p,.project li{color:var(--muted)}.project ul{padding-left:20px}.tech{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}.tech span{font-size:11px;border:1px solid var(--line);padding:7px 10px;border-radius:999px}.note{font-size:11px!important;margin-top:22px}
+.timeline{border-left:1px solid var(--line)}.timeline-item{display:grid;grid-template-columns:180px 1fr;gap:35px;padding:0 0 45px 30px;position:relative}.timeline-item:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--accent);left:-5px;top:8px}.year{color:var(--accent2);font-size:13px}.timeline h3{font:600 23px "Space Grotesk";margin:0}.timeline p{color:var(--muted);margin:8px 0}.timeline strong{display:block}.timeline small{display:block;color:var(--muted);margin-top:4px}
+.achievement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.achievement h3{font:600 20px "Space Grotesk";margin:15px 0 4px}.contact-box{border:1px solid var(--line);border-radius:24px;padding:45px;background:rgba(255,255,255,.025);display:flex;justify-content:space-between;gap:40px;align-items:center}.contact-box>p{font-size:18px;max-width:450px}.contact-links{display:grid;gap:12px}.contact-links a{color:#fff;text-decoration:none}.contact-links a:hover{color:var(--accent2)}footer{max-width:1180px;margin:auto;padding:30px 24px 45px;display:flex;justify-content:space-between;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){nav{display:none;position:absolute;top:70px;right:20px;background:#0d1118;border:1px solid var(--line);padding:15px;border-radius:14px;flex-direction:column}.nav.open nav{display:flex}.menu{display:block}.hero,.about-grid{grid-template-columns:1fr}.hero{padding-top:50px}.hero-card{min-height:390px}.skill-grid{grid-template-columns:1fr 1fr}.achievement-grid{grid-template-columns:1fr 1fr}.contact-box{display:block}.project{grid-template-columns:1fr}.project h3{font-size:30px}.timeline-item{grid-template-columns:1fr;gap:8px}}
+@media(max-width:520px){.section{padding:75px 20px}.nav{padding:0 20px}.hero h1{font-size:54px;letter-spacing:-3px}.skill-grid,.achievement-grid{grid-template-columns:1fr}.hero-card{min-height:330px}.initials{font-size:95px}.mini-stats strong{font-size:17px}}
+
+  </style>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="nav">
+    <a class="logo" href="#home">AK<span>.</span></a>
+    <button class="menu" aria-label="Open menu">☰</button>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">COMPUTER SCIENCE & ENGINEERING</p>
+        <h1>Ankush Kumar<br><span>Tiwari</span></h1>
+        <p class="hero-text">
+          B.Tech CSE student at Lovely Professional University with a strong foundation
+          in programming, databases, development tools and IoT-based projects.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">View My Work ↗</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/ankush-kumar-tiwari-389303386/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:ankushtiwari22112005@gmail.com">Email ↗</a>
+          <a href="tel:+917654298696">Call ↗</a>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <div class="orb"></div>
+        <div class="card-content">
+          <span class="status"><i></i> Available for opportunities</span>
+          <div class="initials">AK</div>
+          <p>Building with code, logic &amp; technology.</p>
+          <div class="mini-stats">
+            <div><strong>8.15</strong><small>CGPA</small></div>
+            <div><strong>1st</strong><small>District Handball</small></div>
+            <div><strong>2nd</strong><small>LPU Talk to Talk</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal"><p class="eyebrow">01 / ABOUT</p><h2>Turning curiosity into <span>projects.</span></h2></div>
+      <div class="about-grid">
+        <p class="large reveal">
+          I am a Computer Science and Engineering student focused on developing practical
+          technical skills through programming, databases, software tools and hands-on projects.
+        </p>
+        <div class="facts reveal">
+          <div><span>University</span><strong>Lovely Professional University</strong></div>
+          <div><span>Degree</span><strong>Bachelor of Technology — CSE</strong></div>
+          <div><span>CGPA</span><strong>8.15</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head reveal"><p class="eyebrow">02 / SKILLS</p><h2>My technical <span>toolkit.</span></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><span>01</span><h3>Languages</h3><p>Python · SQL · C++ · C</p></article>
+        <article class="skill-card reveal"><span>02</span><h3>Databases</h3><p>PostgreSQL · MongoDB · SQL</p></article>
+        <article class="skill-card reveal"><span>03</span><h3>Tools / Platforms</h3><p>Git · GitHub · VS Code · Arduino IDE · Proteus · Postman</p></article>
+        <article class="skill-card reveal"><span>04</span><h3>Soft Skills</h3><p>Communication · Logical Thinking · Teamwork · Time Management · Adaptability</p></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head reveal"><p class="eyebrow">03 / PROJECT</p><h2>Featured <span>work.</span></h2></div>
+      <article class="project reveal">
+        <div class="project-number">01</div>
+        <div>
+          <p class="tag">IoT · ESP32 · Automation</p>
+          <h3>AI Integrated Electric Saver System</h3>
+          <p>
+            Developed an IoT-based smart electricity-saving and monitoring system using ESP32.
+            Integrated PIR, LDR and DHT11 sensors to monitor human presence, light intensity and
+            temperature, with automatic control of lights and fans based on real-time room conditions.
+          </p>
+          <ul>
+            <li>Temperature-based automation for fan control.</li>
+            <li>Ambient light detection for automatic lighting control.</li>
+            <li>Designed to reduce unnecessary electricity consumption.</li>
+          </ul>
+          <div class="tech"><span>ESP32</span><span>PIR Sensor</span><span>LDR</span><span>DHT11</span><span>Relay Module</span><span>Arduino IDE</span><span>Proteus</span></div>
+          <p class="note">GitHub project link was not included in the CV.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="education" class="section">
+      <div class="section-head reveal"><p class="eyebrow">04 / EDUCATION</p><h2>Academic <span>journey.</span></h2></div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><div class="year">2025 — Present</div><div><h3>Lovely Professional University</h3><p>Bachelor of Technology — Computer Science and Engineering</p><strong>CGPA: 8.15</strong><small>Phagwara, Punjab</small></div></div>
+        <div class="timeline-item reveal"><div class="year">2024 — 2026</div><div><h3>H.D. Jain College</h3><p>Higher Secondary Education</p><strong>88%</strong><small>Ara, Bihar</small></div></div>
+        <div class="timeline-item reveal"><div class="year">2022</div><div><h3>Sambhawana Awasiya Uchcha Vidyalaya</h3><p>Secondary Education</p><strong>90%</strong><small>Ara, Bihar</small></div></div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section">
+      <div class="section-head reveal"><p class="eyebrow">05 / ACHIEVEMENTS</p><h2>Milestones &amp; <span>certifications.</span></h2></div>
+      <div class="achievement-grid">
+        <article class="achievement reveal"><b>01</b><h3>2nd Position</h3><p>LPU Talk to Talk Competition</p></article>
+        <article class="achievement reveal"><b>02</b><h3>1st Rank</h3><p>District-Level Handball Competition</p></article>
+        <article class="achievement reveal"><b>03</b><h3>Python Programming</h3><p>Certification</p></article>
+        <article class="achievement reveal"><b>04</b><h3>C Programming</h3><p>Certification · Neo Colab</p></article>
+        <article class="achievement reveal"><b>05</b><h3>Community Development</h3><p>Certificate</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-head reveal"><p class="eyebrow">06 / CONTACT</p><h2>Let's build something <span>useful.</span></h2></div>
+      <div class="contact-box reveal">
+        <p>Interested in connecting? Reach out through email or LinkedIn.</p>
+        <div class="contact-links">
+          <a href="mailto:ankushtiwari22112005@gmail.com">ankushtiwari22112005@gmail.com ↗</a>
+          <a href="tel:+917654298696">+91 7654298696 ↗</a>
+          <a href="https://www.linkedin.com/in/ankush-kumar-tiwari-389303386/" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Ankush Kumar Tiwari</span><span>© 2026 · Portfolio</span></footer>
+  <script>
+const menu=document.querySelector('.menu');
+const nav=document.querySelector('.nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting) entry.target.classList.add('show')});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+  </script>
+</body>
+</html>
